@@ -141,11 +141,11 @@ export default function ServicesSection() {
   return (
     <section id="services" className="relative w-full py-20 bg-black text-[#f0e4d1] overflow-hidden z-20 select-none">
       {/* Section Header */}
-      <div className="max-w-6xl mx-auto px-6 sm:px-16 flex flex-col items-center text-center mb-8 sm:mb-12">
+      <div className="max-w-6xl mx-auto px-6 sm:px-16 flex flex-col items-center text-center mb-12 sm:mb-32">
         <span className="font-serif italic text-sm tracking-widest text-[#f0e4d1] mb-2 lowercase">
           savoir-faire & univers
         </span>
-        <h2 className="text-3xl sm:text-5xl font-normal uppercase tracking-wider text-[#fa9764] ">
+        <h2 className="text-5xl md:text-[7rem] font-normal uppercase tracking-wider text-[#fa9764] ">
           Mes services
         </h2>
       </div>

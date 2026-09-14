@@ -85,11 +85,11 @@ export default function ProjectsSection() {
   return (
     <section id="projets" className="w-full py-24 px-6 sm:px-16 mx-auto z-10">
       {/* Section Header */}
-      <div className="flex flex-col items-center mb-32 text-center">
+      <div className="flex flex-col items-center mb-12 sm:mb-32 text-center">
         <span className="font-serif italic text-sm tracking-widest text-[#f0e4d1] mb-2 lowercase">
           filmographie & collaborations
         </span>
-        <h2 className="text-5xl md:text-[8rem] font-normal uppercase leading-none text-primary">
+        <h2 className="text-5xl md:text-[7rem] font-normal uppercase leading-none text-primary">
           Mon travail<br></br> en action
         </h2>
       </div>

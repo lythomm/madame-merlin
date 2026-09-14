@@ -186,11 +186,11 @@ export default function HomeGalleryParallax() {
 
   return (
     <section ref={sectionRef} className="w-full py-32 px-6 sm:px-16 mx-auto z-10 overflow-hidden">
-      <div className="flex flex-col items-center mb-24 text-center">
+      <div className="flex flex-col items-center mb-12 sm:mb-32 text-center">
         <span className="font-serif italic text-sm tracking-widest text-[#f0e4d1] mb-2 lowercase">
           portfolio
         </span>
-        <h2 className="text-3xl sm:text-5xl font-normal uppercase tracking-wider text-[#fa9764]">
+        <h2 className="text-5xl md:text-[7rem] font-normal uppercase tracking-wider text-[#fa9764]">
           Galerie de Créations
         </h2>
       </div>

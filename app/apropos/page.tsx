@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Navbar from "../components/Navbar";
 import AboutWorkMarquee from "../components/AboutWorkMarquee";
+import Footer from "../components/Footer";
 
 export default function Apropos() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -138,6 +139,7 @@ export default function Apropos() {
         <AboutWorkMarquee />
       </main>
 
+      <Footer />
     </div>
   );
 }

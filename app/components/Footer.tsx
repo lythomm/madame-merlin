@@ -30,8 +30,8 @@ const CREDITS: CreditSection[] = [
     label: "adresse e-mail",
     items: [
       {
-        label: "contact@madame-merlin.fr",
-        href: "mailto:contact@madame-merlin.fr",
+        label: "madamemerlin3@gmail.com",
+        href: "mailto:madamemerlin3@gmail.com",
         external: true,
       },
     ],

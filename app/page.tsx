@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -12,48 +12,9 @@ import TestimonialsMarquee from "./components/TestimonialsMarquee";
 import Footer from "./components/Footer";
 import Link from "next/link";
 
-const PRESTATIONS = [
-  {
-    num: "01",
-    title: "Maquillage Cinéma / Clip",
-    forfait: "Forfait à la journée",
-    price: "350 € / j",
-    description: "Maquillage des acteurs, danseurs et artistes suivant leurs rôles durant le tournage.",
-  },
-  {
-    num: "02",
-    title: "Maquillage Effets Spéciaux",
-    forfait: "Forfait",
-    price: "100 - 150 €",
-    description: "Maquillage d’horreur, effet fatigue. Réalisation de blessures superficielles aux plus graves.",
-  },
-  {
-    num: "03",
-    title: "Maquillage Artistique",
-    forfait: "Forfait à partir de (ou forfait à la journée)",
-    price: "90 - 120 €",
-    description: "Maquillage pour projets photographiques. Face ou body painting, maquillage enfants / événements.",
-  },
-  {
-    num: "04",
-    title: "Maquillage Mode / Beauté",
-    forfait: "Forfait à partir de",
-    price: "70 €",
-    description: "Mise en beauté durant un shooting ou pour un événement.",
-  },
-  {
-    num: "05",
-    title: "Coupe (Tarifs non genrés)",
-    forfait: "À partir de",
-    price: "25 €",
-    description: "Infos événement en publication Instagram (Supplément de 10 € à l’atelier).",
-  },
-];
-
 export default function Home() {
   const containerRef = useRef<HTMLDivElement>(null);
   const textRef = useRef<HTMLDivElement>(null);
-  const [variant, setVariant] = useState<"v1" | "v2" | "v3">("v1");
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -164,69 +125,6 @@ export default function Home() {
 
       {/* Projects Section */}
       <ProjectsSection />
-
-      {/* Prestations Section (Split Showcase Layout & Tarifs) */}
-      <section id="prestations" className="w-full py-24 px-6 sm:px-16 mx-auto z-10">
-        <div className="flex flex-col items-center mb-16 text-center">
-          <span className="font-serif italic text-sm tracking-widest text-[#f0e4d1] mb-2 lowercase">
-            grille tarifaire
-          </span>
-          <h2 className="text-3xl sm:text-5xl font-normal uppercase tracking-wider text-[#fa9764]">
-            Prestations & Tarifs
-          </h2>
-        </div>
-
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          {/* Sticky Left Column */}
-          <div className="lg:col-span-4 lg:sticky lg:top-32 p-8 rounded-sm border border-[#f0e4d1]/10 bg-[#0d0d0d]">
-            <span className="text-xs uppercase tracking-widest text-[#fa9764]">
-              Sur Mesure
-            </span>
-            <h3 className="font-serif text-3xl text-[#f0e4d1] mt-2 mb-4">
-              Réservation & Projets
-            </h3>
-            <p className="text-sm text-[#f0e4d1]/75 leading-relaxed font-sans mb-8">
-              Des prestations adaptées à vos besoins pour le cinéma, la scène, les événements ou les shootings studio.
-            </p>
-            <Link
-              href="/contact"
-              className="block text-center w-full py-3 px-6 bg-[#fa9764] text-black font-medium text-xs uppercase tracking-widest rounded-full hover:bg-[#fa9764]/90 transition-colors"
-            >
-              Prendre rendez-vous
-            </Link>
-          </div>
-
-          {/* Right Cards Column */}
-          <div className="lg:col-span-8 flex flex-col gap-6">
-            {PRESTATIONS.map((item, index) => (
-              <div
-                key={index}
-                className="p-8 rounded-sm border border-[#f0e4d1]/10 bg-[#0d0d0d] flex flex-col gap-4 hover:border-[#fa9764]/40 transition-colors"
-              >
-                <div className="flex justify-between items-start gap-4">
-                  <div>
-                    <span className="text-xs font-serif text-[#fa9764] mr-3">
-                      {item.num}
-                    </span>
-                    <span className="text-xs uppercase tracking-widest text-[#f0e4d1]/50 border border-[#f0e4d1]/10 px-2.5 py-0.5 rounded-full">
-                      {item.forfait}
-                    </span>
-                    <h4 className="font-serif text-2xl text-[#f0e4d1] mt-2">
-                      {item.title}
-                    </h4>
-                  </div>
-                  <span className="text-2xl font-semibold text-[#fa9764] whitespace-nowrap">
-                    {item.price}
-                  </span>
-                </div>
-                <p className="text-sm text-[#f0e4d1]/75 leading-relaxed font-sans">
-                  {item.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Testimonials Section */}
       <section className="w-full py-24 mx-auto">

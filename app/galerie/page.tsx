@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import Image from "next/image";
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 
 export default function Galerie() {
   const galleryDir = path.join(process.cwd(), "public/images/galerie");
@@ -68,9 +69,7 @@ export default function Galerie() {
         </div>
       </main>
 
-      <footer className="w-full py-6 px-8 sm:px-12 flex justify-between items-center text-xs tracking-widest text-zinc-500 uppercase z-10 border-t border-[#f0e4d1]/10">
-        <span>Madame Merlin &copy; {new Date().getFullYear()}</span>
-      </footer>
+      <Footer />
     </div>
   );
 }

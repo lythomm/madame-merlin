@@ -1,5 +1,7 @@
+import Link from "next/link";
 import Navbar from "../components/Navbar";
-import { Sparkles, GraduationCap, Info, MapPin, Calendar, Clock, HeartHandshake } from "lucide-react";
+import Footer from "../components/Footer";
+import { Sparkles, GraduationCap, Info, MapPin, Calendar, Clock, HeartHandshake, ArrowRight } from "lucide-react";
 
 const PRESTATIONS_TARIFS = [
   {
@@ -204,7 +206,28 @@ export default function Tarifs() {
             })}
           </div>
         </section>
+
+        {/* Section 5: CTA Prise de RDV */}
+        <section className="p-10 sm:p-14 rounded-sm border border-primary/40 bg-gradient-to-b from-[#100c09] via-[#090909] to-black text-center max-w-4xl mx-auto space-y-6 shadow-[0_0_35px_rgba(250,151,100,0.08)]">
+          <h2 className="font-serif text-3xl sm:text-4xl text-[#f0e4d1] uppercase tracking-wide">
+            Prêt(e) à réserver votre créneau ?
+          </h2>
+          <p className="text-base sm:text-lg text-[#f0e4d1]/80 max-w-2xl mx-auto font-sans leading-relaxed">
+            Que vous soyez un particulier pour une prestation à l’atelier ou un professionnel pour une production, échangeons sur votre projet.
+          </p>
+          <div className="pt-2 flex justify-center">
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-3 px-10 py-4 bg-primary text-black font-semibold text-xs sm:text-sm uppercase tracking-widest rounded-full hover:bg-primary/90 transition-all duration-200 shadow-[0_0_20px_rgba(250,151,100,0.25)]"
+            >
+              Prendre rendez-vous
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </section>
       </main>
+
+      <Footer />
     </div>
   );
 }

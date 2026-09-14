@@ -11,51 +11,51 @@ interface Testimonial {
 const TESTIMONIALS = [
   {
     quote: "La meilleure ! Je viens de Paris exprès pour me faire coiffer et maquiller par Madame Merlin et je ne suis jamais déçue ! Un amour de personne et une excellente professionnelle, vraiment allez-y les yeux fermés.",
-    author: "Flavie Morato",
+    author: "Flavie M.",
   },
   {
     quote: "Une personne incroyable qui a des doigts de fée. Elle s'est occupée de mes cheveux, de la mise en beauté pour mon mariage et d'un magnifique dessin fait sur mon ventre de grossesse. Douée, adorable et profondément humaine !",
-    author: "Ilona Tbr",
+    author: "Ilona T.",
   },
   {
     quote: "La meilleure coiffeuse-maquilleuse de Toulouse ! Sans aucun doute, foncez la voir ! Elle est humaine, douce, généreuse, et en plus de tout ça elle est super douée !",
-    author: "Claire Authier",
+    author: "Claire A.",
   },
   {
     quote: "Une vraie pro ! Que ce soit en événement, en tournage, pour des projets artistiques ou pour une coiffure de tous les jours, c'est à chaque fois un réel plaisir de faire appel à ses services.",
-    author: "Derboule Mathys",
+    author: "Mathys D.",
   },
   {
     quote: "C’est la personne la plus bienveillante, à l’écoute et douce que j’ai pu rencontrer. Sa passion pour ce qui est fun, coloré, artistique et sort du cadre donne des feux d’artifice qui font briller les yeux !",
-    author: "Agnès Santamaria",
+    author: "Agnès S.",
   },
   {
     quote: "Madame Merlin est extrêmement bienveillante et à l'écoute de nos attentes. Son travail est incroyable et elle est parfaite pour tout projet original et créatif. Je recommande les yeux fermés !",
-    author: "Éris Sf",
+    author: "Éris S.",
   },
   {
     quote: "Un soleil aux multiples talents ! Un accueil plein d'une douceur égale, un coup de ciseaux efficace cernant parfaitement ce qui colle à qui l'on est. Totale confiance côté créatif.",
-    author: "Ixa Jo",
+    author: "Ixa J.",
   },
   {
     quote: "Quelle belle découverte ! Madame Merlin est une si belle personne : gentille, attentionnée et prévenante. Faites-lui confiance, elle va vous transformer et vous embellir !",
-    author: "Julie Tournier",
+    author: "Julie T.",
   },
   {
     quote: "Je recommande Madame Merlin à 100 % ! Elle est jeune et super talentueuse. Des tarifs non genrés et ça on adore !",
-    author: "Anaëlle Jeannin",
+    author: "Anaëlle J.",
   },
   {
     quote: "Une personne très pro, à l'écoute. Je lui confie mes cheveux avec confiance et les yeux fermés ! Je vous la recommande fortement !",
-    author: "Tilia Weevers",
+    author: "Tilia W.",
   },
   {
     quote: "Super coiffeuse à l'écoute qui fait toujours du super boulot. Elle offre des tarifs non genrés, sait s'adapter à la mobilité de ses clients et c'est toujours agréable de discuter avec elle.",
-    author: "Marie François",
+    author: "Marie F.",
   },
   {
     quote: "Très à l'écoute et très gentille. Elle a directement compris ce que je voulais et vérifiait régulièrement tout au long de la coupe si on était sur la même longueur d'onde.",
-    author: "Loume Boub",
+    author: "Loume B.",
   },
   {
     quote: "Toujours un régal de venir ici ! Coiffure méga stylée avant mon concert ce week-end !",
@@ -63,11 +63,11 @@ const TESTIMONIALS = [
   },
   {
     quote: "Tu es accueilli.e dans un lieu tout en douceur. Elle t'accompagne dans tes choix de coupes, couleurs, et t'aide à prendre confiance capillairement !",
-    author: "Agathe Fabre",
+    author: "Agathe F.",
   },
   {
     quote: "Madame Merlin est douce, à l'écoute et très sympa. Je suis venue pour une coupe très courte et j'en suis repartie ravie les deux fois. Je la recommande vivement !",
-    author: "Maureen Chaumat",
+    author: "Maureen C.",
   },
 ];
 

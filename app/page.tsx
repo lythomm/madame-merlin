@@ -233,7 +233,7 @@ export default function Home() {
           <span className="font-serif italic text-sm tracking-widest text-[#f0e4d1] mb-2 lowercase">
             avis & retours
           </span>
-          <h2 className="text-3xl sm:text-5xl font-normal uppercase tracking-wider text-[#fa9764]">
+          <h2 className="text-5xl md:text-[7rem] font-normal uppercase tracking-wider text-[#fa9764]">
             Témoignages
           </h2>
         </div>

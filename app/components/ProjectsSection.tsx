@@ -94,40 +94,33 @@ export default function ProjectsSection() {
         </h2>
       </div>
 
-      {/* Table Container */}
-      <div className="w-full overflow-x-auto pb-4">
-        <div className="min-w-[720px]">
-          {/* Table Header */}
-          <div className="grid grid-cols-12 items-center pb-4 text-xs font-sans uppercase tracking-[0.2em] text-primary/70 border-b border-primary/20">
-            <div className="col-span-5">[ TITRE ]</div>
-            <div className="col-span-3">[ CLIENT ]</div>
-            <div className="col-span-3">[ RÔLE ]</div>
-            <div className="col-span-1 text-right">[ ANNÉE ]</div>
-          </div>
+      {/* Table / List Container */}
+      <div className="w-full max-w-6xl mx-auto">
+        {/* Table Header - Desktop only */}
+        <div className="hidden md:grid grid-cols-12 items-center pb-4 text-xs font-sans uppercase tracking-[0.2em] text-primary/70 border-b border-primary/20">
+          <div className="col-span-5">[ TITRE ]</div>
+          <div className="col-span-3">[ CLIENT ]</div>
+          <div className="col-span-3">[ RÔLE ]</div>
+          <div className="col-span-1 text-right">[ ANNÉE ]</div>
+        </div>
 
-          {/* Table Rows */}
-          <div>
-            {PROJECTS.map((project, index) => (
-              <a
-                key={index}
-                href={project.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group grid grid-cols-12 items-center py-6 sm:py-8 border-b border-primary/20 hover:bg-primary/[0.04] transition-colors cursor-pointer"
-                title={`Ouvrir "${project.title}" sur YouTube`}
-              >
-                <div className="col-span-5 pr-4">
-                  <h3 className="font-serif text-xl sm:text-2xl lg:text-3xl text-primary uppercase tracking-wide group-hover:text-primary/80 transition-colors leading-tight">
-                    {project.title}
-                  </h3>
-                </div>
-                <div className="col-span-3 pr-4 text-xs sm:text-sm font-sans uppercase tracking-wider text-[#f0e4d1]/90">
-                  {project.client}
-                </div>
-                <div className="col-span-3 pr-4 text-xs sm:text-sm font-sans uppercase tracking-wider text-[#f0e4d1]/90">
-                  {project.role}
-                </div>
-                <div className="col-span-1 text-right text-xs sm:text-sm font-sans tracking-wider text-[#f0e4d1]/90 flex items-center justify-end gap-1.5">
+        {/* Rows */}
+        <div className="border-t border-primary/20 md:border-t-0">
+          {PROJECTS.map((project, index) => (
+            <a
+              key={index}
+              href={project.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-col gap-2 md:grid md:grid-cols-12 md:items-center py-5 sm:py-6 md:py-8 border-b border-primary/20 hover:bg-primary/[0.04] transition-colors cursor-pointer"
+              title={`Ouvrir "${project.title}" sur YouTube`}
+            >
+              {/* Title & Mobile Year */}
+              <div className="flex items-start justify-between gap-4 md:col-span-5 md:pr-4">
+                <h3 className="font-serif text-xl sm:text-2xl lg:text-3xl text-primary uppercase tracking-wide group-hover:text-primary/80 transition-colors leading-tight">
+                  {project.title}
+                </h3>
+                <div className="md:hidden shrink-0 flex items-center gap-1.5 text-xs font-sans tracking-wider text-[#f0e4d1]/80 pt-0.5">
                   <span>{project.year}</span>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -137,16 +130,45 @@ export default function ProjectsSection() {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="w-3.5 h-3.5 text-primary opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200 hidden sm:inline-block"
+                    className="w-3.5 h-3.5 text-primary"
                     aria-hidden="true"
                   >
                     <path d="M7 17L17 7" />
                     <path d="M7 7h10v10" />
                   </svg>
                 </div>
-              </a>
-            ))}
-          </div>
+              </div>
+
+              {/* Client */}
+              <div className="md:col-span-3 md:pr-4 text-xs sm:text-sm font-sans uppercase tracking-wider text-[#f0e4d1]/90">
+                {project.client}
+              </div>
+
+              {/* Role */}
+              <div className="md:col-span-3 md:pr-4 text-xs sm:text-sm font-sans uppercase tracking-wider text-primary/80 md:text-[#f0e4d1]/90">
+                {project.role}
+              </div>
+
+              {/* Desktop Year */}
+              <div className="hidden md:flex md:col-span-1 text-right text-xs sm:text-sm font-sans tracking-wider text-[#f0e4d1]/90 items-center justify-end gap-1.5">
+                <span>{project.year}</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-3.5 h-3.5 text-primary opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17L17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </div>
+            </a>
+          ))}
         </div>
       </div>
     </section>

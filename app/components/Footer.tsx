@@ -47,12 +47,7 @@ const CREDITS: CreditSection[] = [
         label: "Instagram",
         href: "https://www.instagram.com/madame.merlin/",
         external: true,
-      },
-      {
-        label: "Facebook",
-        href: "https://www.instagram.com/madame.merlin/",
-        external: true,
-      },
+      }
     ],
   },
 ];

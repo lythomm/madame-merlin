@@ -9,6 +9,7 @@ import HomeGalleryParallax from "./components/HomeGalleryParallax";
 import ServicesSection from "./components/ServicesSection";
 import ProjectsSection from "./components/ProjectsSection";
 import TestimonialsMarquee from "./components/TestimonialsMarquee";
+import Footer from "./components/Footer";
 import Link from "next/link";
 
 const PRESTATIONS = [
@@ -255,6 +256,9 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      {/* Film End Credits Footer */}
+      <Footer />
     </div>
   );
 }

@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Navbar from "./components/Navbar";
 import HomeGalleryParallax from "./components/HomeGalleryParallax";
 import ServicesSection from "./components/ServicesSection";
+import ProjectsSection from "./components/ProjectsSection";
 import TestimonialsMarquee from "./components/TestimonialsMarquee";
 import Link from "next/link";
 
@@ -159,6 +160,9 @@ export default function Home() {
 
       {/* Services Section with Horizontal Fan Scroll */}
       <ServicesSection />
+
+      {/* Projects Section */}
+      <ProjectsSection />
 
       {/* Prestations Section (Split Showcase Layout & Tarifs) */}
       <section id="prestations" className="w-full py-24 px-6 sm:px-16 mx-auto z-10">

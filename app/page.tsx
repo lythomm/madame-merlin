@@ -240,6 +240,21 @@ export default function Home() {
 
         <TestimonialsMarquee />
       </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="relative w-full bg-black overflow-hidden">
+        <div className="w-full bg-primary/70 text-black py-28 sm:py-36 md:py-44 px-6 flex flex-col items-center justify-center text-center">
+          <h2 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[7rem] font-normal uppercase tracking-tight leading-[0.95] max-w-5xl mx-auto mb-10 sm:mb-12 select-none">
+            Envie de voir<br />ce que le maquillage<br />peut faire ?
+          </h2>
+          <Link
+            href="/contact"
+            className="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-black text-[#f0e4d1] text-xs sm:text-sm uppercase tracking-widest font-sans hover:bg-black/85 hover:scale-105 transition-all"
+          >
+            Me contacter
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

@@ -56,7 +56,7 @@ export default function Home() {
         </h1>
 
         <p className="font-italianno text-3xl sm:text-4xl md:text-5xl text-[#f0e4d1]/90 mt-12">
-          Maquilleuse, Coiffeuse et Styliste artistique
+          Maquilleuse, Coiffeuse et Styliste artistique à Toulouse
         </p>
       </section>
 
@@ -70,9 +70,9 @@ export default function Home() {
             ref={textRef}
             className="text-sm sm:text-lg leading-relaxed text-foreground font-sans will-change-transform transform-gpu"
           >
-            Maquilleuse et coiffeuse professionnelle diplômée en lettres & arts,
-            Madame Merlin conçoit chaque prestation comme une expérience artistique unique.
-            Du maquillage naturel aux métamorphoses extravagantes, elle met sa créativité
+            Maquilleuse et coiffeuse professionnelle basée à Toulouse (Croix-Daurade),
+            diplômée en lettres & arts, Madame Merlin conçoit chaque prestation comme une expérience artistique unique.
+            Du maquillage naturel aux métamorphoses extravagantes et effets spéciaux (SFX), elle met sa créativité
             au service de la scène, du cinéma, de l’événementiel et du quotidien.
           </div>
 
@@ -80,7 +80,7 @@ export default function Home() {
             <div className="relative w-full max-w-lg aspect-[3/4] overflow-hidden rounded-sm">
               <Image
                 src="/images/madame-merlin.jpg"
-                alt="Madame Merlin - Maquilleuse et Coiffeuse"
+                alt="Madame Merlin - Maquilleuse et Coiffeuse artistique à Toulouse"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 512px"

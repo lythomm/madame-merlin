@@ -19,10 +19,13 @@ const RIGHT_LINKS = NAV_LINKS.slice(2);
 export default function Navbar() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
+  const [prevPathname, setPrevPathname] = useState(pathname);
 
-  useEffect(() => {
+  if (prevPathname !== pathname) {
+    setPrevPathname(pathname);
     setIsOpen(false);
-  }, [pathname]);
+  }
+
 
   useEffect(() => {
     if (isOpen) {

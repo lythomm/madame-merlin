@@ -207,7 +207,7 @@ export default function HomeGalleryParallax() {
             <div className={`relative w-full ${item.aspect} overflow-hidden rounded-sm bg-[#0d0d0d]`}>
               <Image
                 src={item.src}
-                alt={`Création Madame Merlin ${item.id}`}
+                alt={`Création artistique maquillage et coiffure Madame Merlin Toulouse ${item.id}`}
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"

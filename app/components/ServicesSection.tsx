@@ -14,27 +14,27 @@ const SERVICE_IMAGES: ServiceImage[] = [
   {
     id: 0,
     src: "/images/services/0.jpg",
-    alt: "Service Maquillage Cinéma & Clip"
+    alt: "Service Maquillage Cinéma & Clip - Madame Merlin Toulouse",
   },
   {
     id: 1,
     src: "/images/services/1.jpg",
-    alt: "Service Effets Spéciaux SFX"
+    alt: "Service Effets Spéciaux SFX & Prothèses - Madame Merlin Toulouse",
   },
   {
     id: 2,
     src: "/images/services/2.jpg",
-    alt: "Service Maquillage Artistique"
+    alt: "Service Maquillage Artistique & Face Painting - Madame Merlin Toulouse",
   },
   {
     id: 3,
     src: "/images/services/3.jpg",
-    alt: "Service Maquillage Mode & Beauté"
+    alt: "Service Maquillage Mode & Beauté Shooting - Madame Merlin Toulouse",
   },
   {
     id: 4,
     src: "/images/services/4.jpg",
-    alt: "Service Coiffure & Stylisme"
+    alt: "Service Coiffure non genrée & Stylisme - Madame Merlin Toulouse",
   },
 ];
 

@@ -1,8 +1,24 @@
+import type { Metadata } from "next";
 import fs from "fs";
 import path from "path";
 import Image from "next/image";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+
+export const metadata: Metadata = {
+  title: "Galerie de Créations Maquillage & SFX à Toulouse",
+  description:
+    "Portfolio de Madame Merlin à Toulouse. Découvrez nos réalisations en maquillage effets spéciaux (SFX), cinéma, tournages de clips, face painting et coiffure artistique.",
+  alternates: {
+    canonical: "/galerie",
+  },
+  openGraph: {
+    title: "Galerie de Créations Maquillage & SFX | Madame Merlin Toulouse",
+    description:
+      "Explorez le portfolio de réalisations maquillage, coiffure et effets spéciaux de Madame Merlin.",
+    url: "/galerie",
+  },
+};
 
 export default function Galerie() {
   const galleryDir = path.join(process.cwd(), "public/images/galerie");
@@ -58,7 +74,7 @@ export default function Galerie() {
               >
                 <Image
                   src={src}
-                  alt={`Création Madame Merlin ${index + 1}`}
+                  alt={`Création artistique maquillage et coiffure Madame Merlin Toulouse ${index + 1}`}
                   fill
                   className="object-cover"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 33vw, 20vw"

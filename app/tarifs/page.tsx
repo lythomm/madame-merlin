@@ -1,7 +1,23 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { Sparkles, GraduationCap, Info, MapPin, Calendar, Clock, HeartHandshake, ArrowRight } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Prestations & Tarifs Coiffure et Maquillage à Toulouse",
+  description:
+    "Grille tarifaire de Madame Merlin à Toulouse (Croix-Daurade). Tarifs non genrés : coupes de cheveux, maquillage artistique, effets spéciaux (SFX) et cours d'auto-maquillage à Flourens.",
+  alternates: {
+    canonical: "/tarifs",
+  },
+  openGraph: {
+    title: "Prestations & Tarifs Coiffure et Maquillage | Madame Merlin Toulouse",
+    description:
+      "Tarifs non genrés pour coupes de cheveux, maquillage événementiel, SFX cinéma et cours particuliers de maquillage à Toulouse.",
+    url: "/tarifs",
+  },
+};
 
 const PRESTATIONS_TARIFS = [
   {

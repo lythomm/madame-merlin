@@ -5,6 +5,7 @@ import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Navbar from "./components/Navbar";
+import HeroTitleAnimated from "./components/HeroTitleAnimated";
 import HomeGalleryParallax from "./components/HomeGalleryParallax";
 import ServicesSection from "./components/ServicesSection";
 import ProjectsSection from "./components/ProjectsSection";
@@ -51,13 +52,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="min-h-[50vh] md:min-h-[85vh] flex flex-col items-center justify-center text-center px-4 z-10">
-        <h1 className="text-7xl md:text-8xl lg:text-[14rem] font-normal tracking-wider text-primary uppercase leading-[0.9] select-none">
-          MADAME <br />MERLIN
-        </h1>
-
-        <p className="font-italianno text-3xl sm:text-4xl md:text-5xl text-[#f0e4d1]/90 mt-12">
-          Maquilleuse, Coiffeuse et Styliste artistique à Toulouse
-        </p>
+        <HeroTitleAnimated />
       </section>
 
       {/* Presentation Section */}

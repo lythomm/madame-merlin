@@ -246,7 +246,7 @@ export default function Home() {
       <section id="contact" className="relative w-full bg-black overflow-hidden">
         <div className="w-full bg-primary/70 text-black py-28 sm:py-36 md:py-44 px-6 flex flex-col items-center justify-center text-center">
           <h2 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-[7rem] font-normal uppercase tracking-tight leading-[0.95] max-w-5xl mx-auto mb-10 sm:mb-12 select-none">
-            Envie de voir<br />ce que le maquillage<br />peut faire ?
+            Votre vision,<br />mon pinceau.
           </h2>
           <Link
             href="/contact"

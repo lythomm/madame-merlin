@@ -106,8 +106,20 @@ export default function Footer() {
       </div>
 
       {/* Discreet bottom copyright line */}
-      <div className="mt-28 sm:mt-36 pt-8 border-t border-[#f0e4d1]/10 text-center font-sans text-[11px] uppercase tracking-[0.25em] text-[#f0e4d1]/40">
+      <div className="mt-28 sm:mt-36 pt-8 border-t border-[#f0e4d1]/10 text-center font-sans text-[11px] uppercase tracking-[0.25em] text-[#f0e4d1]/40 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
         <p>Madame Merlin &copy; {new Date().getFullYear()} &mdash; Tous droits réservés</p>
+        <span className="hidden sm:inline">&bull;</span>
+        <p>
+          Fait avec ❤️ par{" "}
+          <a
+            href="https://thomas-ly.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#f0e4d1]/70 hover:text-primary transition-colors underline underline-offset-4 decoration-[#f0e4d1]/20 hover:decoration-primary"
+          >
+            Thomas LY
+          </a>
+        </p>
       </div>
     </footer>
   );

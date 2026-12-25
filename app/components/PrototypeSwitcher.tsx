@@ -7,24 +7,20 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 export interface PrototypeVariantOption {
   key: "A" | "B" | "C";
   name: string;
-  vibe: string;
 }
 
 export const PROTOTYPE_VARIANTS: PrototypeVariantOption[] = [
   {
     key: "A",
     name: "Nouveau Cirque & Cabaret Solaire",
-    vibe: "Arches de scène, velours émeraude & billetterie foraine",
   },
   {
     key: "B",
     name: "Fanzine Punk & Collage Pop",
-    vibe: "Polaroids scotchés, Bento pop, damier & marqueur",
   },
   {
     key: "C",
     name: "La Roulotte & Guichet Rose",
-    vibe: "Pastel forain, guichet interactif & cartes tarot",
   },
 ];
 
@@ -91,7 +87,7 @@ export default function PrototypeSwitcher({
     <div
       role="region"
       aria-label="Comparateur de prototypes de landing page"
-      className="fixed bottom-4 left-1/2 -translate-x-1/2 z-[100] max-w-[95vw]"
+      className="fixed bottom-8 left-1/2 -translate-x-1/2 z-[100] max-w-[95vw]"
     >
       <div className="flex items-center gap-2 sm:gap-3 px-3 py-2 rounded-full bg-[#111111]/95 text-white border border-white/20 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-md font-sans">
         <button
@@ -105,7 +101,7 @@ export default function PrototypeSwitcher({
         </button>
 
         {/* Quick variant pills */}
-        <div className="flex items-center gap-1">
+        <div className="flex items-center gap-2">
           {PROTOTYPE_VARIANTS.map((v) => {
             const isSelected = v.key === current;
             return (
@@ -125,19 +121,6 @@ export default function PrototypeSwitcher({
               </button>
             );
           })}
-        </div>
-
-        <div className="px-2 text-left leading-tight hidden sm:block min-w-[210px]">
-          <div className="text-xs font-semibold tracking-wide text-white">
-            {activeVariant.key} — {activeVariant.name}
-          </div>
-          <div className="text-[11px] text-white/65 truncate">
-            {activeVariant.vibe}
-          </div>
-        </div>
-
-        <div className="px-1.5 text-xs font-semibold text-white sm:hidden">
-          {activeVariant.name}
         </div>
 
         <button

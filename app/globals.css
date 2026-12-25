@@ -39,12 +39,31 @@
     font-family: var(--font-geist-sans), sans-serif;
   }
 
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
+  h1:not([data-prototype-variant] *),
+  h2:not([data-prototype-variant] *),
+  h3:not([data-prototype-variant] *),
+  h4:not([data-prototype-variant] *),
+  h5:not([data-prototype-variant] *),
+  h6:not([data-prototype-variant] *) {
     font-family: 'Gambarino', serif !important;
+  }
+
+  @keyframes prototype-marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-prototype-marquee {
+    animation: prototype-marquee 32s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-prototype-marquee {
+      animation: none;
+    }
   }
 }

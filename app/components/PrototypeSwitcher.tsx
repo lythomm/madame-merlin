@@ -7,24 +7,20 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 export interface PrototypeVariantOption {
   key: "A" | "B" | "C";
   name: string;
-  vibe: string;
 }
 
 export const PROTOTYPE_VARIANTS: PrototypeVariantOption[] = [
   {
     key: "A",
     name: "Nouveau Cirque & Cabaret Solaire",
-    vibe: "Arches de scène, velours émeraude & billetterie foraine",
   },
   {
     key: "B",
     name: "Fanzine Punk & Collage Pop",
-    vibe: "Polaroids scotchés, Bento pop, damier & marqueur",
   },
   {
     key: "C",
     name: "La Roulotte & Guichet Rose",
-    vibe: "Pastel forain, guichet interactif & cartes tarot",
   },
 ];
 
@@ -125,19 +121,6 @@ export default function PrototypeSwitcher({
               </button>
             );
           })}
-        </div>
-
-        <div className="px-2 text-left leading-tight hidden sm:block min-w-[210px]">
-          <div className="text-xs font-semibold tracking-wide text-white">
-            {activeVariant.key} — {activeVariant.name}
-          </div>
-          <div className="text-[11px] text-white/65 truncate">
-            {activeVariant.vibe}
-          </div>
-        </div>
-
-        <div className="px-1.5 text-xs font-semibold text-white sm:hidden">
-          {activeVariant.name}
         </div>
 
         <button

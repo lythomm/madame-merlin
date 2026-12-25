@@ -79,10 +79,6 @@ export default function PrototypeSwitcher({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [cycle]);
 
-  if (process.env.NODE_ENV === "production") {
-    return null;
-  }
-
   return (
     <div
       role="region"
